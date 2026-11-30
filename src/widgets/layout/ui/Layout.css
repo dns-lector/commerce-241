@@ -7,9 +7,23 @@ body {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    font-family: Arial, sans-serif;
 }
 header {
-
+    background-color: #ed6015;
+    color: snow;
+    padding: 1rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+header nav {
+    display: flex;
+    gap: 1rem;
+}
+.nav-link {
+    color: snow;
+    text-decoration: none;
 }
 main {
     flex: 1;
