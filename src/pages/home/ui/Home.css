@@ -1,0 +1,34 @@
+.category-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 2vw;
+}
+.category-block {
+    border: 1px solid lightgray;
+    border-radius: 15px;
+    display: grid;
+    grid-template-rows: 30px 1fr 1fr;
+    grid-template-columns:  1fr 1fr;
+    max-width: 22vw;
+    gap: 10px;
+    padding: 10px;
+}
+.category-block h2 {
+    padding: 0;
+    margin: 0;
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.5vw;
+}
+.category-item a {
+    color: #222;
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+}
+.category-item img {
+    border-radius: 10px;
+    width: 90%;
+}

@@ -27,7 +27,9 @@ header nav {
 }
 main {
     flex: 1;
+    margin: 0 1vw;
 }
 footer {
-
+    background-color: #444;
+    color: snow;
 }
