@@ -35,7 +35,7 @@ const sections: ISection[] = [
             {
                 id: "kitchen-2",
                 imageUrl: "kitchen-2.jpg",
-                title: "Mixing Bowls with Airtight Lids Set, 26PCS Stainless Steel Khaki Bowls with Grater Attachments, Non-Slip Bottoms &amp; Kitchen Gadgets Set, Size 7, 4, 2.5, 2.0,1.5, 1QT, Great for Mixing &amp; Serving",
+                title: "Mixing Bowls with Airtight Lids Set, 26PCS Stainless Steel Khaki Bowls with Grater Attachments, Non-Slip Bottoms & Kitchen Gadgets Set, Size 7, 4, 2.5, 2.0,1.5, 1QT, Great for Mixing & Serving",
                 rating: 4.8,
                 ratingCnt: 5300,
                 salesCnt: 10345,
@@ -67,7 +67,7 @@ const sections: ISection[] = [
             {
                 id: "kitchen-3",
                 imageUrl: "kitchen-3.jpg",
-                title: "Mueller Pro-Series 10-in-1, 8 Blade Vegetable Chopper, Onion Mincer, Cutter, Dicer, Egg Slicer with Container, French Fry Cutter Potatoe Slicer, Home Essentials &amp; Kitchen Gadgets, Salad Chopper",
+                title: "Mueller Pro-Series 10-in-1, 8 Blade Vegetable Chopper, Onion Mincer, Cutter, Dicer, Egg Slicer with Container, French Fry Cutter Potatoe Slicer, Home Essentials & Kitchen Gadgets, Salad Chopper",
                 rating: 4.5,
                 ratingCnt: 33900,
                 salesCnt: 20222,
