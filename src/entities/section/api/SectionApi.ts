@@ -1,15 +1,21 @@
 import type ISection from "../model/ISection";
 
 export default class SectionApi {
+    static #cache:Record<string, ISection> = {};
 
     static getBySlug(slug:string): Promise<ISection> {
         return new Promise((resolve, reject) => {
-            let section = sections.find(s => s.slug == slug);
-            setTimeout(
-                () => section 
-                    ? resolve(section) 
-                    : reject("slug not found: " + slug), 
+            if(SectionApi.#cache[slug]) {
+                resolve(SectionApi.#cache[slug]);
+            }
+            else {
+                let section = sections.find(s => s.slug == slug);
+                setTimeout(
+                    section
+                    ? () => {SectionApi.#cache[slug] = section; resolve(section);}
+                    : () => reject("slug not found: " + slug),
                 600);
+            }
         });
     }
 }
@@ -34,14 +40,12 @@ const sections: ISection[] = [
                     {
                         id: "laptop-1-1",
                         titleAddon: "256GB Storage",
-                        color: "",
                         price: 39500,
                         stock: 10,
                     },
                     {
                         id: "laptop-1-2",
                         titleAddon: "384GB Storage",
-                        color: "",
                         price: 41500,
                         stock: 10,
                     },
@@ -60,14 +64,12 @@ const sections: ISection[] = [
                     {
                         id: "laptop-2-1",
                         titleAddon: "256GB Storage",
-                        color: "",
                         price: 41500,
                         stock: 10,
                     },
                     {
                         id: "laptop-2-2",
                         titleAddon: "384GB Storage",
-                        color: "",
                         price: 41500,
                         stock: 10,
                     },
@@ -86,14 +88,14 @@ const sections: ISection[] = [
                     {
                         id: "laptop-3-1",
                         titleAddon: "256GB Storage",
-                        color: "",
+                        color: null,
                         price: 41500,
                         stock: 10,
                     },
                     {
                         id: "laptop-3-2",
                         titleAddon: "384GB Storage",
-                        color: "",
+                        color: null,
                         price: 41500,
                         stock: 10,
                     },

@@ -63,3 +63,10 @@
     white-space: nowrap;
     text-overflow: ellipsis;
 }
+
+.product-card i {
+    color: #555;
+    font-size: 1.1vw;
+    font-weight: 400;
+    padding: 0 1vw;
+}

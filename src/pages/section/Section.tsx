@@ -16,6 +16,9 @@ export default function Section() {
 
     useEffect(() => {
         CategoryApi.getAll().then(setCategories);
+    }, []);
+
+    useEffect(() => {
         if(slug) {
             setLoading(true);
             SectionApi
@@ -30,7 +33,7 @@ export default function Section() {
             setSection(undefined);
             setLoading(false);
         }
-    }, []);
+    }, [slug]);
 
     return <>
     {isLoading ? <p>Loading...</p>
@@ -47,7 +50,7 @@ export default function Section() {
                         {categories
                         .reduce((acc:ICategoryItem[], ctg) => [...acc, ...ctg.items], [])
                         .filter(item => item.href != slug)
-                        .map(item => <Link className="other-section" to={`/section/${item.href}`}>
+                        .map(item => <Link key={item.id} className="other-section" to={`/section/${item.href}`}>
                             <img src={item.imageUrl} />
                             <p>{item.subtitle}</p>
                         </Link>)
@@ -57,11 +60,15 @@ export default function Section() {
                 <div className="products-container">
                     {section.products.map(p => <ProductCard key={p.id} product={p} />)}
                 </div>
-            </div>
-            
+            </div>            
         </div>
     </div>
     }
     </>;
 }
 
+/*
+Д.З. Додати до блоку з переліком категорій на сторінці розділу
+(section) кнопки прокрутки в лівий та правий боки. 
+Реалізувати їх роботу.
+*/
