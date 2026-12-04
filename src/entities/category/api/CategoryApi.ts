@@ -1,10 +1,19 @@
 import type ICategory from "../model/ICategory"
 
 export default class CategoryApi {
+    static #cache: ICategory[] | null = null;
 
     static getAll(): Promise<ICategory[]> {
         return new Promise<ICategory[]>( (resolve, reject) => {
-            setTimeout(() => {resolve(categories)}, 600);
+            if(CategoryApi.#cache != null) {
+                resolve(CategoryApi.#cache);
+            }
+            else {
+                setTimeout(() => {
+                    CategoryApi.#cache = categories;
+                    resolve(CategoryApi.#cache)
+                }, 600);
+            }
         });
     }
 }
