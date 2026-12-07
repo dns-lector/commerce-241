@@ -5,10 +5,14 @@ import Contact from "../../pages/contact/Contact";
 import Layout from "../../widgets/layout/Layout";
 import Section from "../../pages/section/Section";
 import NotFound from "../../pages/not_found/NotFound";
+import { useState } from "react";
+import type IUser from "../../entities/user/model/IUser";
+import AppContext from "../../features/context/lib/AppContext";
 
 export default function App() {
+  const [user, setUser] = useState<IUser|undefined>();
 
-  return <>  
+  return <AppContext.Provider value={{user, setUser}}>
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Layout />}>
@@ -21,5 +25,5 @@ export default function App() {
         </Route>
       </Routes>
     </BrowserRouter>
-  </>;
+  </AppContext.Provider>;
 }
