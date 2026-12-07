@@ -33,3 +33,18 @@ footer {
     background-color: #444;
     color: snow;
 }
+.busy-wrapper {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: #c3c3c37e;
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.busy-content {
+    font-size: larger;
+}
