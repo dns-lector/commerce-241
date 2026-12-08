@@ -25,6 +25,11 @@ header nav {
     color: snow;
     text-decoration: none;
 }
+.nav-user-avatar {
+    max-width: 24px;
+    max-height: 24px;
+    border-radius: 50%;
+}
 main {
     flex: 1;
     margin: 0 1vw;

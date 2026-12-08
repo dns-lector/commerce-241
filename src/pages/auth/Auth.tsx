@@ -4,6 +4,7 @@ import UserApi from "../../entities/user/api/UserApi";
 import AppContext from "../../features/context/lib/AppContext";
 import { useNavigate } from "react-router-dom";
 import { ButtonTypes, SiteButton } from "../../features/site_button/ui/SiteButton";
+import UserService from "../../entities/user/lib/UserService";
 
 export default function Auth() {
     // вилучаємо дані з провайдера контексту (див. App.tsx)
@@ -18,6 +19,7 @@ export default function Auth() {
 
     const [login, setLogin] = useState("");
     const [password, setPassword] = useState("");
+    const [isRemember, setRemember] = useState(false);
 
     const isFormValid = login.length > 2 && password.length > 2;
 
@@ -26,6 +28,10 @@ export default function Auth() {
         UserApi.authenticate(login, password)
         .then((u) => {
             if(u) {
+                if(isRemember) {
+                    // зберігаємо одержані дані до локального сховища
+                    UserService.saveLocal(u);
+                }
                 setUser(u);
             }
             else {
@@ -41,10 +47,19 @@ export default function Auth() {
 
     return <div className="auth-page-container">
     <h1>Вхід&nbsp;до&nbsp;профілю</h1>
+
     <input type="text" placeholder="Логін" className="auth-input"
         value={login} onChange={e => setLogin(e.target.value)} />
+
     <input type="password" placeholder="********" className="auth-input"
         value={password} onChange={e => setPassword(e.target.value)} />
+
+    <div className="auth-input">
+        <input type="checkbox" checked={isRemember} id="remember"
+            onChange={e => setRemember(e.target.checked)} />
+        <label htmlFor="remember">Запам'ятати мене</label>
+    </div>
+
     <SiteButton 
         buttonType={isFormValid ? ButtonTypes.primary : ButtonTypes.disabled}
         title="Вхід"

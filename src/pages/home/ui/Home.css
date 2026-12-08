@@ -32,3 +32,6 @@
     border-radius: 10px;
     width: 90%;
 }
+.category-item span { /* subtitle */
+    font-size: 1.25vw;
+}
