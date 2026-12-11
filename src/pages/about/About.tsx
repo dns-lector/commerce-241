@@ -16,12 +16,18 @@ export default function About() {
             interval: 10,
         });
     };
+    const onDangerClick = () => {
+        addToast({
+            message: "Urgent toast " + Math.random(),
+            isUrgent: true,
+        });
+    };
 
     return <>
     <h1>ITSTEP University</h1>
     <SiteButton action={onPrimaryClick} buttonType={ButtonTypes.primary} title="Primary" />
     <SiteButton action={onSecondaryClick} buttonType={ButtonTypes.secondary} title="Secondary" />
-    <SiteButton buttonType={ButtonTypes.danger} title="Danger" />
+    <SiteButton action={onDangerClick} buttonType={ButtonTypes.danger} title="Danger" />
     <SiteButton buttonType={ButtonTypes.disabled} title="Disabled" />
     </>;
 }

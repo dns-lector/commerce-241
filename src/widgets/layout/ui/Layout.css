@@ -37,6 +37,7 @@ main {
 footer {
     background-color: #444;
     color: snow;
+    padding: .5rem 1rem;
 }
 .busy-wrapper {
     position: fixed;
@@ -52,4 +53,28 @@ footer {
 }
 .busy-content {
     font-size: larger;
+}
+.toaster-container {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100vw;
+    height: 100px;
+    z-index: 101;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: start;
+    /* background-color: #a1c9767e; */
+}
+.toast-view {
+    color: snow;
+    border-radius: 10px;
+    padding: 1em 2em;
+}
+.toast-view-normal {
+    background-color: #c95212ed;
+}
+.toast-view-urgent {
+    background-color: #b72d11ed;
 }
