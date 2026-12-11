@@ -3,10 +3,15 @@ import type IUser from "../../entities/user/model/IUser";
 import AppContext from "../../features/context/lib/AppContext";
 import Router from "./Router";
 import UserService from "../../entities/user/lib/UserService";
+import type IToast from "../../features/toast/model/IToast";
 
 export default function App() {
   const [user, setUser] = useState<IUser|undefined>();
   const [isBusy, setBusy] = useState<boolean>(false);
+  const [toastQueue, setToastQueue] = useState<IToast[]>([]);
+  const addToast = (toast:IToast):void => {
+    setToastQueue([...toastQueue, toast]);
+  };
 
   // при запуску застосунку перевіряємо наявність збережених
   // локальних даних та відновлюємо їх
@@ -19,8 +24,8 @@ export default function App() {
     }
   }, []);
 
-  return <AppContext.Provider value={{user, setUser, isBusy, setBusy}}>
-    <Router />
+  return <AppContext.Provider value={{addToast, isBusy, setBusy, user, setUser}}>
+    <Router toastQueue={toastQueue}  setToastQueue={setToastQueue} />
     
   </AppContext.Provider>;
 }
@@ -36,6 +41,13 @@ Toast - повідомлення, що з'являється на певний �
 
 Модальні повідомлення - (на заміну alert,...) - такі, що
 блокують роботу з застосунком до реакції користувача. 
+
+Toast: model[]
+model: {
+  message, (+ title, + icon, + action/href)
+  interval,
+  isUrgent
+}
 
 
 Д.З. Додати перевірку того, що токен користувача є дійсним

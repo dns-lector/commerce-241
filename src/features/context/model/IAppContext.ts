@@ -1,4 +1,5 @@
 import type IUser from "../../../entities/user/model/IUser";
+import type IToast from "../../toast/model/IToast";
 
 /*
 Контекст (оточення) - утворення Реакт-вузла, який
@@ -13,4 +14,5 @@ export default interface IAppContext {
     setUser(_:IUser|undefined):void,
     isBusy: boolean,
     setBusy(_:boolean):void,
+    addToast(_:IToast):void,
 }

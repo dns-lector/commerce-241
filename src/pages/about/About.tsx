@@ -1,10 +1,26 @@
+import { useContext } from "react";
 import { ButtonTypes, SiteButton } from "../../features/site_button/ui/SiteButton";
+import AppContext from "../../features/context/lib/AppContext";
 
 export default function About() {
+    const {addToast} = useContext(AppContext);
+
+    const onPrimaryClick = () => {
+        addToast({
+            message: "Default toast " + Math.random(),
+        });
+    };
+    const onSecondaryClick = () => {
+        addToast({
+            message: "Long toast " + Math.random(),
+            interval: 10,
+        });
+    };
+
     return <>
     <h1>ITSTEP University</h1>
-    <SiteButton buttonType={ButtonTypes.primary} title="Primary" />
-    <SiteButton buttonType={ButtonTypes.secondary} title="Secondary" />
+    <SiteButton action={onPrimaryClick} buttonType={ButtonTypes.primary} title="Primary" />
+    <SiteButton action={onSecondaryClick} buttonType={ButtonTypes.secondary} title="Secondary" />
     <SiteButton buttonType={ButtonTypes.danger} title="Danger" />
     <SiteButton buttonType={ButtonTypes.disabled} title="Disabled" />
     </>;
