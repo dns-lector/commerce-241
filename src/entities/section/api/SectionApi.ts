@@ -42,12 +42,14 @@ const sections: ISection[] = [
                         titleAddon: "256GB Storage",
                         price: 39500,
                         stock: 10,
+                        imageUrl: "laptop-1.jpg",
                     },
                     {
                         id: "laptop-1-2",
                         titleAddon: "384GB Storage",
                         price: 41500,
                         stock: 10,
+                        imageUrl: "laptop-1.jpg",
                     },
                 ]
             },
@@ -66,12 +68,14 @@ const sections: ISection[] = [
                         titleAddon: "256GB Storage",
                         price: 41500,
                         stock: 10,
+                        imageUrl: "laptop-2.jpg",
                     },
                     {
                         id: "laptop-2-2",
                         titleAddon: "384GB Storage",
                         price: 41500,
                         stock: 10,
+                        imageUrl: "laptop-2.jpg",
                     },
                 ]
             },
@@ -91,6 +95,7 @@ const sections: ISection[] = [
                         color: null,
                         price: 41500,
                         stock: 10,
+                        imageUrl: "laptop-3.jpg",
                     },
                     {
                         id: "laptop-3-2",
@@ -98,6 +103,7 @@ const sections: ISection[] = [
                         color: null,
                         price: 41500,
                         stock: 10,
+                        imageUrl: "laptop-3.jpg",
                     },
                 ]
             },
@@ -117,6 +123,7 @@ const sections: ISection[] = [
                         color: "",
                         price: 41500,
                         stock: 10,
+                        imageUrl: "laptop-4.jpg",
                     },
                     {
                         id: "laptop-4-2",
@@ -124,6 +131,7 @@ const sections: ISection[] = [
                         color: "",
                         price: 41500,
                         stock: 10,
+                        imageUrl: "laptop-4.jpg",
                     },
                 ]
             },
@@ -144,7 +152,7 @@ const sections: ISection[] = [
                 ratingCnt: 3900,
                 salesCnt: 40000,
                 banner: "Best seller",
-                versions: []
+                versions: [{id: "kitchen-1-1", imageUrl: "kitchen-1.jpg", price: 750, stock: 10}]
             },
             {
                 id: "kitchen-2",
@@ -161,6 +169,7 @@ const sections: ISection[] = [
                         color: "#ddd",
                         price: 2499,
                         stock: 10,
+                        imageUrl: "kitchen-2.jpg",
                     },
                     {
                         id: "kitchen-2-2",
@@ -168,6 +177,7 @@ const sections: ISection[] = [
                         color: "#444",
                         price: 2499,
                         stock: 10,
+                        imageUrl: "kitchen-2.jpg",
                     },
                     {
                         id: "kitchen-2-3",
@@ -175,6 +185,7 @@ const sections: ISection[] = [
                         color: "#c8a033",
                         price: 2499,
                         stock: 10,
+                        imageUrl: "kitchen-2.jpg",
                     }
                 ]
             },
@@ -186,7 +197,7 @@ const sections: ISection[] = [
                 ratingCnt: 33900,
                 salesCnt: 20222,
                 banner: "Best seller",
-                versions: []
+                versions: [{id: "kitchen-3-1", imageUrl: "kitchen-3.jpg", price: 850, stock: 10}]
             },
             {
                 id: "kitchen-4",
@@ -197,7 +208,7 @@ const sections: ISection[] = [
                 ratingCnt: 15900,
                 salesCnt: 30000,
                 banner: "Overall Pick",
-                versions: []
+                versions: [{id: "kitchen-4-1", imageUrl: "kitchen-4.jpg", price: 599, stock: 10}]
             }
         ]
     },

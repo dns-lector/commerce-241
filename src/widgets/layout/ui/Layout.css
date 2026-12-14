@@ -25,10 +25,24 @@ header nav {
     color: snow;
     text-decoration: none;
 }
+.nav-logo {
+    color: snow;
+    text-decoration: none;
+}
 .nav-user-avatar {
     max-width: 24px;
     max-height: 24px;
     border-radius: 50%;
+}
+.nav-cart-link {
+    position: relative;
+}
+.nav-cart-link span {
+    position: absolute;
+    left: 8px;
+    top: -8px;
+    color: snow;
+    font-weight: 500;
 }
 main {
     flex: 1;

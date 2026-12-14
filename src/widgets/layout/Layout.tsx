@@ -8,7 +8,7 @@ export default function Layout(
     {toastQueue, setToastQueue}:
     {toastQueue:IToast[], setToastQueue:React.Dispatch<React.SetStateAction<IToast[]>>}
 ) {
-    const {isBusy, user} = useContext(AppContext);
+    const {isBusy, user, activeCart} = useContext(AppContext);
     const [shownToast, setShownToast] = useState<IToast|undefined>();
 
     useEffect(() => {
@@ -30,9 +30,9 @@ export default function Layout(
 
     return <>
     <header>
-        <div className="logo">
+        <Link to="/" className="nav-logo">
             Commerce-241
-        </div>
+        </Link>
         <div className="search">
             <input type="text" placeholder="Search..." />
         </div>
@@ -53,7 +53,16 @@ export default function Layout(
             :<Link className="nav-link" to="/auth" title="Вхід до сайту">
                 <span className="material-symbols-outlined">account_circle</span>
             </Link>}
-            
+            <Link 
+                to="/cart" className="nav-cart-link"
+                title={activeCart.items.length == 0 
+                    ? "Ваш кошик поки що порожній" 
+                    : "У кошику " + activeCart.items.length + 
+                        " позицій на " + activeCart.price + " грн"}
+            >
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#e3e3e3"><path d="M5.59,21.41Q5,20.83 5,20t0.59-1.41T7,18q0.83 0 1.41,0.59Q9,19.18 9,20T8.41,21.41Q7.83,22 7,22T5.59,21.41Zm10,0Q15,20.83 15,20t0.59-1.41T17,18t1.41,0.59Q19,19.18 19,20t-0.59,1.41T17,22t-1.41-0.59ZM1,4V2H4.28l4.25,9h7l3.9-7H21.7l-4.4,7.95q-0.27,0.5-0.74,0.78T15.55,13H8.1L7,15H19v2H7q-1.13,0-1.71-0.98T5.25,14.05L6.6,11.6L3,4H1Z"/></svg>
+                <span>{activeCart.items.length}</span>
+            </Link>
         </nav>
     </header>
 
