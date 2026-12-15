@@ -5,6 +5,7 @@ import './ProductCard.css';
 import AppContext from "../../../features/context/lib/AppContext";
 import { useNavigate } from "react-router-dom";
 import type ICart from "../../../entities/cart/model/ICart";
+import CartSerice from "../../../entities/cart/lib/CartService";
 
 export default function ProductCard({product}:{product:IProduct}) {
     const {activeCart, setActiveCart} = useContext(AppContext);
@@ -35,11 +36,7 @@ export default function ProductCard({product}:{product:IProduct}) {
                 ],
             };
             // будь-яка зміна кошику потребує перерахунку усіх цін в своєму складі.
-            let cartPrice = 0;
-            for(let ci of newCart.items) {
-                cartPrice += ci.price * ci.quantity;
-            }
-            newCart.price = cartPrice;
+            CartSerice.calcPrices(newCart);
             // ------------------
             setActiveCart(newCart);
         }

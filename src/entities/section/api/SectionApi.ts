@@ -152,7 +152,7 @@ const sections: ISection[] = [
                 ratingCnt: 3900,
                 salesCnt: 40000,
                 banner: "Best seller",
-                versions: [{id: "kitchen-1-1", imageUrl: "kitchen-1.jpg", price: 750, stock: 10}]
+                versions: [{id: "kitchen-1-1", imageUrl: "kitchen-1.jpg", price: 1000, stock: 10}]
             },
             {
                 id: "kitchen-2",
