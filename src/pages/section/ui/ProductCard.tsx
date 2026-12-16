@@ -42,6 +42,10 @@ export default function ProductCard({product}:{product:IProduct}) {
         }
     };
 
+    const toOptionsClick = () => {
+        navigate(`/product/${product.slug || product.id}`);
+    }
+
     return <div className="product-card">
         <div className="product-card-banner">
             {product.banner && <span>{product.banner}</span>}
@@ -65,7 +69,7 @@ export default function ProductCard({product}:{product:IProduct}) {
         {product.description && <p>{product.description}</p>}
         { isInCart ? <SiteButton title="До кошику" action={toCartClick} className="product-card-button" buttonType={ButtonTypes.secondary} />
         : product.versions.length == 1 ? <SiteButton title="Придбати" action={toCartClick} className="product-card-button" />
-        : <SiteButton title="До опцій" className="product-card-button" buttonType={ButtonTypes.danger} />
+        : <SiteButton title="До опцій" action={toOptionsClick} className="product-card-button" buttonType={ButtonTypes.danger} />
         }
     </div>
 }

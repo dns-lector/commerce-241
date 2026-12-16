@@ -1,7 +1,7 @@
 import Base64 from "../../../shared/base64/Base64";
 import type IUser from "../model/IUser";
 
-// Сервіси - набори методів для спрощення роботи 
+// Сервіси - набори методів для спрощення роботи  
 export default class UserService {
     static #userKey:string = "user-241";
 
