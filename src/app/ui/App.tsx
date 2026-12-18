@@ -46,7 +46,9 @@ export default function App() {
     CartSerice.saveLocal(cart);
   }, [cart]);
 
-  return <AppContext.Provider value={{activeCart:cart, setActiveCart:setCart, addToast, isBusy, setBusy, user, setUser}}>
+  const cartService = new CartService(cart, setCart);
+
+  return <AppContext.Provider value={{cartService, activeCart:cart, setActiveCart:setCart, addToast, isBusy, setBusy, user, setUser}}>
     <Router toastQueue={toastQueue}  setToastQueue={setToastQueue} />
     
   </AppContext.Provider>;
