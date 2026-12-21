@@ -6,18 +6,18 @@ export default class SectionApi {
 
     static getBySlug(slug:string, page:number=1, pageSize:number=3): Promise<ISection> {
         return new Promise((resolve, reject) => {
-            if(SectionApi.#cache[slug]) {
-                resolve(SectionApi.#cache[slug]);
+            const cacheKey = `${slug}/${page}?page_size=${pageSize}`;
+            if(SectionApi.#cache[cacheKey]) {
+                resolve(SectionApi.#cache[cacheKey]);
             }
             else {
                 let section = sections.find(s => s.slug == slug);
                 setTimeout(
                     section
                     ? () => {
-                        SectionApi.#cache[slug] = section;
                         let startIndex = pageSize * (page - 1);
-                        let endIndex = pageSize * page;                      
-                        resolve({
+                        let endIndex = pageSize * page;    
+                        const res = {
                             ...section,
                             products: section.products.slice(startIndex, endIndex),
                             pagination: {
@@ -26,7 +26,9 @@ export default class SectionApi {
                                 totalItems: section.products.length,
                                 totalPages: Math.ceil( section.products.length / pageSize ),
                             }
-                        });
+                        };
+                        SectionApi.#cache[cacheKey] = res;                  
+                        resolve(res);
                     }
                     : () => reject("slug not found: " + slug),
                 600);

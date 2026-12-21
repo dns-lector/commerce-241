@@ -326,6 +326,413 @@ const sections: ISection[] = [
                 salesCnt: 30000,
                 banner: "Overall Pick",
                 versions: [{id: "kitchen-4-1", imageUrl: "kitchen-4.jpg", price: 599, stock: 10}]
+            },
+            ///////////////
+            {
+                id: "kitchen-13",
+                imageUrl: "kitchen-1.jpg",
+                title: "Astercook Bamboo Cutting Boards for Kitchen",
+                description: "Reversible boards with wood storage stand, juice grooves and easy-grip handles for chopping and charcuterie.",
+                rating: 4.5,
+                ratingCnt: 3900,
+                salesCnt: 40000,
+                banner: "Best seller",
+                versions: [{id: "kitchen-1-1", imageUrl: "kitchen-1.jpg", price: 1000, stock: 10}]
+            },
+            {
+                id: "kitchen-14",
+                imageUrl: "kitchen-2.jpg",
+                title: "Mixing Bowls with Airtight Lids Set, 26PCS Stainless Steel Khaki Bowls with Grater Attachments, Non-Slip Bottoms & Kitchen Gadgets Set, Size 7, 4, 2.5, 2.0,1.5, 1QT, Great for Mixing & Serving",
+                rating: 4.8,
+                ratingCnt: 5300,
+                salesCnt: 10345,
+                banner: "Best seller",
+                versions: [
+                    {
+                        id: "kitchen-2-1",
+                        titleAddon: "Silver",
+                        color: "#ddd",
+                        price: 2499,
+                        stock: 10,
+                        imageUrl: "kitchen-2.jpg",
+                    },
+                    {
+                        id: "kitchen-2-2",
+                        titleAddon: "Graphite",
+                        color: "#444",
+                        price: 2499,
+                        stock: 10,
+                        imageUrl: "kitchen-2-2.jpg",
+                    },
+                    {
+                        id: "kitchen-2-3",
+                        titleAddon: "Gold",
+                        color: "#c8a033",
+                        price: 2499,
+                        stock: 10,
+                        imageUrl: "kitchen-2.jpg",
+                    }
+                ]
+            },
+            {
+                id: "kitchen-15",
+                imageUrl: "kitchen-3.jpg",
+                title: "Mueller Pro-Series 10-in-1, 8 Blade Vegetable Chopper, Onion Mincer, Cutter, Dicer, Egg Slicer with Container, French Fry Cutter Potatoe Slicer, Home Essentials & Kitchen Gadgets, Salad Chopper",
+                rating: 4.5,
+                ratingCnt: 33900,
+                salesCnt: 20222,
+                banner: "Best seller",
+                versions: [{id: "kitchen-3-1", imageUrl: "kitchen-3.jpg", price: 850, stock: 10}]
+            },
+            {
+                id: "kitchen-16",
+                imageUrl: "kitchen-4.jpg",
+                title: "Cisily Sponge Holder for Kitchen Sink, Sink Organizer with Brush Holder",
+                description: "Black Kitchen Countertop Organizers and Storage Essentials, Rustproof 304 Stainless Steel",
+                rating: 4.6,
+                ratingCnt: 15900,
+                salesCnt: 30000,
+                banner: "Overall Pick",
+                versions: [{id: "kitchen-4-1", imageUrl: "kitchen-4.jpg", price: 599, stock: 10}]
+            },
+
+            
+            {
+                id: "kitchen-17",
+                imageUrl: "kitchen-1.jpg",
+                title: "Astercook Bamboo Cutting Boards for Kitchen",
+                description: "Reversible boards with wood storage stand, juice grooves and easy-grip handles for chopping and charcuterie.",
+                rating: 4.5,
+                ratingCnt: 3900,
+                salesCnt: 40000,
+                banner: "Best seller",
+                versions: [{id: "kitchen-1-1", imageUrl: "kitchen-1.jpg", price: 1000, stock: 10}]
+            },
+            {
+                id: "kitchen-18",
+                imageUrl: "kitchen-2.jpg",
+                title: "Mixing Bowls with Airtight Lids Set, 26PCS Stainless Steel Khaki Bowls with Grater Attachments, Non-Slip Bottoms & Kitchen Gadgets Set, Size 7, 4, 2.5, 2.0,1.5, 1QT, Great for Mixing & Serving",
+                rating: 4.8,
+                ratingCnt: 5300,
+                salesCnt: 10345,
+                banner: "Best seller",
+                versions: [
+                    {
+                        id: "kitchen-2-1",
+                        titleAddon: "Silver",
+                        color: "#ddd",
+                        price: 2499,
+                        stock: 10,
+                        imageUrl: "kitchen-2.jpg",
+                    },
+                    {
+                        id: "kitchen-2-2",
+                        titleAddon: "Graphite",
+                        color: "#444",
+                        price: 2499,
+                        stock: 10,
+                        imageUrl: "kitchen-2-2.jpg",
+                    },
+                    {
+                        id: "kitchen-2-3",
+                        titleAddon: "Gold",
+                        color: "#c8a033",
+                        price: 2499,
+                        stock: 10,
+                        imageUrl: "kitchen-2.jpg",
+                    }
+                ]
+            },
+            {
+                id: "kitchen-19",
+                imageUrl: "kitchen-3.jpg",
+                title: "Mueller Pro-Series 10-in-1, 8 Blade Vegetable Chopper, Onion Mincer, Cutter, Dicer, Egg Slicer with Container, French Fry Cutter Potatoe Slicer, Home Essentials & Kitchen Gadgets, Salad Chopper",
+                rating: 4.5,
+                ratingCnt: 33900,
+                salesCnt: 20222,
+                banner: "Best seller",
+                versions: [{id: "kitchen-3-1", imageUrl: "kitchen-3.jpg", price: 850, stock: 10}]
+            },
+            {
+                id: "kitchen-20",
+                imageUrl: "kitchen-4.jpg",
+                title: "Cisily Sponge Holder for Kitchen Sink, Sink Organizer with Brush Holder",
+                description: "Black Kitchen Countertop Organizers and Storage Essentials, Rustproof 304 Stainless Steel",
+                rating: 4.6,
+                ratingCnt: 15900,
+                salesCnt: 30000,
+                banner: "Overall Pick",
+                versions: [{id: "kitchen-4-1", imageUrl: "kitchen-4.jpg", price: 599, stock: 10}]
+            },
+            {
+                id: "kitchen-21",
+                imageUrl: "kitchen-1.jpg",
+                title: "Astercook Bamboo Cutting Boards for Kitchen",
+                description: "Reversible boards with wood storage stand, juice grooves and easy-grip handles for chopping and charcuterie.",
+                rating: 4.5,
+                ratingCnt: 3900,
+                salesCnt: 40000,
+                banner: "Best seller",
+                versions: [{id: "kitchen-1-1", imageUrl: "kitchen-1.jpg", price: 1000, stock: 10}]
+            },
+            {
+                id: "kitchen-22",
+                imageUrl: "kitchen-2.jpg",
+                title: "Mixing Bowls with Airtight Lids Set, 26PCS Stainless Steel Khaki Bowls with Grater Attachments, Non-Slip Bottoms & Kitchen Gadgets Set, Size 7, 4, 2.5, 2.0,1.5, 1QT, Great for Mixing & Serving",
+                rating: 4.8,
+                ratingCnt: 5300,
+                salesCnt: 10345,
+                banner: "Best seller",
+                versions: [
+                    {
+                        id: "kitchen-2-1",
+                        titleAddon: "Silver",
+                        color: "#ddd",
+                        price: 2499,
+                        stock: 10,
+                        imageUrl: "kitchen-2.jpg",
+                    },
+                    {
+                        id: "kitchen-2-2",
+                        titleAddon: "Graphite",
+                        color: "#444",
+                        price: 2499,
+                        stock: 10,
+                        imageUrl: "kitchen-2-2.jpg",
+                    },
+                    {
+                        id: "kitchen-2-3",
+                        titleAddon: "Gold",
+                        color: "#c8a033",
+                        price: 2499,
+                        stock: 10,
+                        imageUrl: "kitchen-2.jpg",
+                    }
+                ]
+            },
+            {
+                id: "kitchen-23",
+                imageUrl: "kitchen-3.jpg",
+                title: "Mueller Pro-Series 10-in-1, 8 Blade Vegetable Chopper, Onion Mincer, Cutter, Dicer, Egg Slicer with Container, French Fry Cutter Potatoe Slicer, Home Essentials & Kitchen Gadgets, Salad Chopper",
+                rating: 4.5,
+                ratingCnt: 33900,
+                salesCnt: 20222,
+                banner: "Best seller",
+                versions: [{id: "kitchen-3-1", imageUrl: "kitchen-3.jpg", price: 850, stock: 10}]
+            },
+            {
+                id: "kitchen-24",
+                imageUrl: "kitchen-4.jpg",
+                title: "Cisily Sponge Holder for Kitchen Sink, Sink Organizer with Brush Holder",
+                description: "Black Kitchen Countertop Organizers and Storage Essentials, Rustproof 304 Stainless Steel",
+                rating: 4.6,
+                ratingCnt: 15900,
+                salesCnt: 30000,
+                banner: "Overall Pick",
+                versions: [{id: "kitchen-4-1", imageUrl: "kitchen-4.jpg", price: 599, stock: 10}]
+            },
+            {
+                id: "kitchen-25",
+                imageUrl: "kitchen-1.jpg",
+                title: "Astercook Bamboo Cutting Boards for Kitchen",
+                description: "Reversible boards with wood storage stand, juice grooves and easy-grip handles for chopping and charcuterie.",
+                rating: 4.5,
+                ratingCnt: 3900,
+                salesCnt: 40000,
+                banner: "Best seller",
+                versions: [{id: "kitchen-1-1", imageUrl: "kitchen-1.jpg", price: 1000, stock: 10}]
+            },
+            {
+                id: "kitchen-26",
+                imageUrl: "kitchen-2.jpg",
+                title: "Mixing Bowls with Airtight Lids Set, 26PCS Stainless Steel Khaki Bowls with Grater Attachments, Non-Slip Bottoms & Kitchen Gadgets Set, Size 7, 4, 2.5, 2.0,1.5, 1QT, Great for Mixing & Serving",
+                rating: 4.8,
+                ratingCnt: 5300,
+                salesCnt: 10345,
+                banner: "Best seller",
+                versions: [
+                    {
+                        id: "kitchen-2-1",
+                        titleAddon: "Silver",
+                        color: "#ddd",
+                        price: 2499,
+                        stock: 10,
+                        imageUrl: "kitchen-2.jpg",
+                    },
+                    {
+                        id: "kitchen-2-2",
+                        titleAddon: "Graphite",
+                        color: "#444",
+                        price: 2499,
+                        stock: 10,
+                        imageUrl: "kitchen-2-2.jpg",
+                    },
+                    {
+                        id: "kitchen-2-3",
+                        titleAddon: "Gold",
+                        color: "#c8a033",
+                        price: 2499,
+                        stock: 10,
+                        imageUrl: "kitchen-2.jpg",
+                    }
+                ]
+            },
+            {
+                id: "kitchen-27",
+                imageUrl: "kitchen-3.jpg",
+                title: "Mueller Pro-Series 10-in-1, 8 Blade Vegetable Chopper, Onion Mincer, Cutter, Dicer, Egg Slicer with Container, French Fry Cutter Potatoe Slicer, Home Essentials & Kitchen Gadgets, Salad Chopper",
+                rating: 4.5,
+                ratingCnt: 33900,
+                salesCnt: 20222,
+                banner: "Best seller",
+                versions: [{id: "kitchen-3-1", imageUrl: "kitchen-3.jpg", price: 850, stock: 10}]
+            },
+            {
+                id: "kitchen-28",
+                imageUrl: "kitchen-4.jpg",
+                title: "Cisily Sponge Holder for Kitchen Sink, Sink Organizer with Brush Holder",
+                description: "Black Kitchen Countertop Organizers and Storage Essentials, Rustproof 304 Stainless Steel",
+                rating: 4.6,
+                ratingCnt: 15900,
+                salesCnt: 30000,
+                banner: "Overall Pick",
+                versions: [{id: "kitchen-4-1", imageUrl: "kitchen-4.jpg", price: 599, stock: 10}]
+            },
+
+            
+            {
+                id: "kitchen-29",
+                imageUrl: "kitchen-1.jpg",
+                title: "Astercook Bamboo Cutting Boards for Kitchen",
+                description: "Reversible boards with wood storage stand, juice grooves and easy-grip handles for chopping and charcuterie.",
+                rating: 4.5,
+                ratingCnt: 3900,
+                salesCnt: 40000,
+                banner: "Best seller",
+                versions: [{id: "kitchen-1-1", imageUrl: "kitchen-1.jpg", price: 1000, stock: 10}]
+            },
+            {
+                id: "kitchen-30",
+                imageUrl: "kitchen-2.jpg",
+                title: "Mixing Bowls with Airtight Lids Set, 26PCS Stainless Steel Khaki Bowls with Grater Attachments, Non-Slip Bottoms & Kitchen Gadgets Set, Size 7, 4, 2.5, 2.0,1.5, 1QT, Great for Mixing & Serving",
+                rating: 4.8,
+                ratingCnt: 5300,
+                salesCnt: 10345,
+                banner: "Best seller",
+                versions: [
+                    {
+                        id: "kitchen-2-1",
+                        titleAddon: "Silver",
+                        color: "#ddd",
+                        price: 2499,
+                        stock: 10,
+                        imageUrl: "kitchen-2.jpg",
+                    },
+                    {
+                        id: "kitchen-2-2",
+                        titleAddon: "Graphite",
+                        color: "#444",
+                        price: 2499,
+                        stock: 10,
+                        imageUrl: "kitchen-2-2.jpg",
+                    },
+                    {
+                        id: "kitchen-2-3",
+                        titleAddon: "Gold",
+                        color: "#c8a033",
+                        price: 2499,
+                        stock: 10,
+                        imageUrl: "kitchen-2.jpg",
+                    }
+                ]
+            },
+            {
+                id: "kitchen-31",
+                imageUrl: "kitchen-3.jpg",
+                title: "Mueller Pro-Series 10-in-1, 8 Blade Vegetable Chopper, Onion Mincer, Cutter, Dicer, Egg Slicer with Container, French Fry Cutter Potatoe Slicer, Home Essentials & Kitchen Gadgets, Salad Chopper",
+                rating: 4.5,
+                ratingCnt: 33900,
+                salesCnt: 20222,
+                banner: "Best seller",
+                versions: [{id: "kitchen-3-1", imageUrl: "kitchen-3.jpg", price: 850, stock: 10}]
+            },
+            {
+                id: "kitchen-32",
+                imageUrl: "kitchen-4.jpg",
+                title: "Cisily Sponge Holder for Kitchen Sink, Sink Organizer with Brush Holder",
+                description: "Black Kitchen Countertop Organizers and Storage Essentials, Rustproof 304 Stainless Steel",
+                rating: 4.6,
+                ratingCnt: 15900,
+                salesCnt: 30000,
+                banner: "Overall Pick",
+                versions: [{id: "kitchen-4-1", imageUrl: "kitchen-4.jpg", price: 599, stock: 10}]
+            },
+            {
+                id: "kitchen-33",
+                imageUrl: "kitchen-1.jpg",
+                title: "Astercook Bamboo Cutting Boards for Kitchen",
+                description: "Reversible boards with wood storage stand, juice grooves and easy-grip handles for chopping and charcuterie.",
+                rating: 4.5,
+                ratingCnt: 3900,
+                salesCnt: 40000,
+                banner: "Best seller",
+                versions: [{id: "kitchen-1-1", imageUrl: "kitchen-1.jpg", price: 1000, stock: 10}]
+            },
+            {
+                id: "kitchen-34",
+                imageUrl: "kitchen-2.jpg",
+                title: "Mixing Bowls with Airtight Lids Set, 26PCS Stainless Steel Khaki Bowls with Grater Attachments, Non-Slip Bottoms & Kitchen Gadgets Set, Size 7, 4, 2.5, 2.0,1.5, 1QT, Great for Mixing & Serving",
+                rating: 4.8,
+                ratingCnt: 5300,
+                salesCnt: 10345,
+                banner: "Best seller",
+                versions: [
+                    {
+                        id: "kitchen-2-1",
+                        titleAddon: "Silver",
+                        color: "#ddd",
+                        price: 2499,
+                        stock: 10,
+                        imageUrl: "kitchen-2.jpg",
+                    },
+                    {
+                        id: "kitchen-2-2",
+                        titleAddon: "Graphite",
+                        color: "#444",
+                        price: 2499,
+                        stock: 10,
+                        imageUrl: "kitchen-2-2.jpg",
+                    },
+                    {
+                        id: "kitchen-2-3",
+                        titleAddon: "Gold",
+                        color: "#c8a033",
+                        price: 2499,
+                        stock: 10,
+                        imageUrl: "kitchen-2.jpg",
+                    }
+                ]
+            },
+            {
+                id: "kitchen-35",
+                imageUrl: "kitchen-3.jpg",
+                title: "Mueller Pro-Series 10-in-1, 8 Blade Vegetable Chopper, Onion Mincer, Cutter, Dicer, Egg Slicer with Container, French Fry Cutter Potatoe Slicer, Home Essentials & Kitchen Gadgets, Salad Chopper",
+                rating: 4.5,
+                ratingCnt: 33900,
+                salesCnt: 20222,
+                banner: "Best seller",
+                versions: [{id: "kitchen-3-1", imageUrl: "kitchen-3.jpg", price: 850, stock: 10}]
+            },
+            {
+                id: "kitchen-36",
+                imageUrl: "kitchen-4.jpg",
+                title: "Cisily Sponge Holder for Kitchen Sink, Sink Organizer with Brush Holder",
+                description: "Black Kitchen Countertop Organizers and Storage Essentials, Rustproof 304 Stainless Steel",
+                rating: 4.6,
+                ratingCnt: 15900,
+                salesCnt: 30000,
+                banner: "Overall Pick",
+                versions: [{id: "kitchen-4-1", imageUrl: "kitchen-4.jpg", price: 599, stock: 10}]
             }
         ]
     },
