@@ -5,43 +5,39 @@
     padding: .25em .75em;
 }
 .site-button-primary {
-    background-color: #8b1793;
     border: 1px solid #65116b;
     cursor: pointer;
 }
 .site-button-primary:hover {
-    background-color: #b01dba;
+    background-color: #b01dba !important;
 }
 .site-button-primary:active {
-    background-color: #db26e8;
+    background-color: #db26e8 !important;
 }
 
 .site-button-secondary {
-    background-color: #469317;
     border: 1px solid #2f6b11;
     cursor: pointer;
 }
 .site-button-secondary:hover {
-    background-color: #3cba1d;
+    background-color: var(--secondary-hover) !important;
 }
 .site-button-secondary:active {
-    background-color: #50e826;
+    background-color: #50e826 !important;
 }
 
 .site-button-danger {
-    background-color: #932717;
     border: 1px solid #6b1a11;
     cursor: pointer;
 }
 .site-button-danger:hover {
-    background-color: #ba351d;
+    background-color: #ba351d !important;
 }
 .site-button-danger:active {
-    background-color: #e83d26;
+    background-color: #e83d26 !important;
 }
 
 .site-button-disabled {
-    background-color: #3f3f3f;
-    border: 1px solid #757575;
+    border: 1px solid #3f3f3f;
     cursor: default;
 }

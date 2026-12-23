@@ -3,12 +3,14 @@ import './ui/Layout.css';
 import { useContext, useEffect, useState } from "react";
 import AppContext from "../../features/context/lib/AppContext";
 import type IToast from "../../features/toast/model/IToast";
+import themeLight from "../../app/ui/ThemeLight";
+import themeDark from "../../app/ui/ThemeDark";
 
 export default function Layout(
     {toastQueue, setToastQueue}:
     {toastQueue:IToast[], setToastQueue:React.Dispatch<React.SetStateAction<IToast[]>>}
 ) {
-    const {isBusy, user, activeCart} = useContext(AppContext);
+    const {isBusy, user, activeCart, theme, setTheme} = useContext(AppContext);
     const [shownToast, setShownToast] = useState<IToast|undefined>();
 
     useEffect(() => {
@@ -28,11 +30,24 @@ export default function Layout(
         }
     }, [toastQueue]);
 
+    const themeSeclectorClick = () => {
+        setTheme(theme.colorScheme.surface == themeLight.colorScheme.surface
+            ? themeDark : themeLight
+        )
+    }
+
     return <>
-    <header>
-        <Link to="/" className="nav-logo">
-            Commerce-241
-        </Link>
+    <header style={{
+        color:theme.colorScheme.onTertiary, 
+        backgroundColor:theme.colorScheme.tertiary}}>
+        <span>
+            <Link to="/" className="nav-logo">
+                Commerce-241
+            </Link>
+            <span onClick={themeSeclectorClick}
+                style={{backgroundColor: theme.colorScheme.surface}} 
+                className="theme-selector"></span>
+        </span>
         <div className="search">
             <input type="text" placeholder="Search..." />
         </div>
@@ -66,7 +81,7 @@ export default function Layout(
         </nav>
     </header>
 
-    <main>
+    <main style={{backgroundColor:theme.colorScheme.surface,color:theme.colorScheme.onSurface}}>
         <Outlet />
     </main>
 

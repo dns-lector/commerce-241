@@ -10,12 +10,17 @@ body {
     font-family: Arial, sans-serif;
 }
 header {
-    background-color: #ed6015;
-    color: snow;
     padding: 1rem;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
+}
+.theme-selector {
+    display: inline-block;
+    border-radius: 50%;
+    cursor: pointer;
+    width: 1em;
+    height: 1em;
 }
 header nav {
     display: flex;
@@ -46,7 +51,7 @@ header nav {
 }
 main {
     flex: 1;
-    margin: 0 1vw;
+    padding: 0 1vw;
 }
 footer {
     background-color: #444;

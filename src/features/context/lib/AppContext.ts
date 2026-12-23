@@ -3,6 +3,8 @@ import type IAppContext from "../model/IAppContext";
 import CartService from "../../../entities/cart/lib/CartService";
 
 const AppContext = createContext<IAppContext>({
+    theme: null!,
+    setTheme(_) {throw "setTheme Not Implemented";},
     user: undefined,
     setUser(_) {throw "setUser Not Implemented";},
     isBusy: false,
@@ -11,6 +13,8 @@ const AppContext = createContext<IAppContext>({
     activeCart: CartService.emptyCart,
     setActiveCart(_) {throw "setActiveCart Not Implemented";},
     cartService: null!,
+    showModal(_) {throw "showModal Not Implemented";},
+    
 });
 
 export default AppContext;

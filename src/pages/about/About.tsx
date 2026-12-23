@@ -3,24 +3,35 @@ import { ButtonTypes, SiteButton } from "../../features/site_button/ui/SiteButto
 import AppContext from "../../features/context/lib/AppContext";
 
 export default function About() {
-    const {addToast} = useContext(AppContext);
+    const {showModal, addToast} = useContext(AppContext);
 
     const onPrimaryClick = () => {
-        addToast({
-            message: "Default toast " + Math.random(),
-        });
+        showModal({
+            title: "This is modal title mean the headliner",
+            message: "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Amet alias ratione commodi cupiditate perspiciatis, praesentium esse fugit recusandae tempora quam velit dolores dolorem saepe voluptatibus vel impedit labore nisi quod.",
+            isCancellable: true,
+        })
     };
     const onSecondaryClick = () => {
-        addToast({
-            message: "Long toast " + Math.random(),
-            interval: 10,
-        });
+        showModal({
+            title: "This is modal title mean the headliner",
+            message: "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Amet alias ratione commodi cupiditate perspiciatis, praesentium esse fugit recusandae tempora quam velit dolores dolorem saepe voluptatibus vel impedit labore nisi quod.",
+            buttons: [
+                {title: "Придбати", type: ButtonTypes.primary, action: () => {addToast({message: "Замовлення оформлене"})}},
+                {title: "Відкласти", type: ButtonTypes.secondary},
+            ]
+        })
     };
     const onDangerClick = () => {
-        addToast({
-            message: "Urgent toast " + Math.random(),
-            isUrgent: true,
-        });
+        showModal({
+            title: "This is modal title mean the headliner",
+            message: "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Amet alias ratione commodi cupiditate perspiciatis, praesentium esse fugit recusandae tempora quam velit dolores dolorem saepe voluptatibus vel impedit labore nisi quod.",
+            buttons: [
+                <SiteButton title="Замовити" />,
+                <SiteButton title="Додати" buttonType={ButtonTypes.danger} 
+                action={() => {addToast({message: "Додано"})}} />,
+            ]
+        })
     };
 
     return <>
