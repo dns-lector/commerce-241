@@ -1,4 +1,5 @@
 import type ITheme from "../../features/theme/model/ITheme";
+import typographyNunito from "./TypographyNunito";
 
 const themeLight:ITheme = {
     colorScheme: {
@@ -15,7 +16,7 @@ const themeLight:ITheme = {
         surfaceContainerHigh: "#707070",
         onSurface:            "#323232"
     },
-    typography: {},
+    typography: typographyNunito,
 }
 
 export default themeLight;

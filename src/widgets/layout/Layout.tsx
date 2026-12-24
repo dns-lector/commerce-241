@@ -39,7 +39,8 @@ export default function Layout(
     return <>
     <header style={{
         color:theme.colorScheme.onTertiary, 
-        backgroundColor:theme.colorScheme.tertiary}}>
+        backgroundColor:theme.colorScheme.tertiary,
+        ...theme.typography.bodyMedium}}>
         <span>
             <Link to="/" className="nav-logo">
                 Commerce-241
@@ -81,7 +82,10 @@ export default function Layout(
         </nav>
     </header>
 
-    <main style={{backgroundColor:theme.colorScheme.surface,color:theme.colorScheme.onSurface}}>
+    <main style={{
+        backgroundColor:theme.colorScheme.surface,
+        color:theme.colorScheme.onSurface,
+        ...theme.typography.bodyMedium}}>
         <Outlet />
     </main>
 

@@ -6,7 +6,7 @@ import './ui/Home.css';
 import AppContext from "../../features/context/lib/AppContext";
 
 export default function Home() {
-    const {setBusy} = useContext(AppContext);
+    const {setBusy, theme} = useContext(AppContext);
     const [categories, setCategories] = useState<ICategory[]>([]);
 
     useEffect(() => {
@@ -17,7 +17,7 @@ export default function Home() {
     }, []);
 
     return <>
-    <h1>
+    <h1 style={theme.typography.headlineMediumEmphasized}>
         Вітаємо у крамниці!
     </h1>
     <div className="category-container">
